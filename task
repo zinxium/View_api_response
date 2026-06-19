@@ -1,0 +1,23 @@
+import axios from 'axios';
+
+const options = {
+  method: 'GET',
+  url: 'https://truth-dare.p.rapidapi.com/truthDareApi/truth/all',
+  headers: {
+    'x-rapidapi-key': 'a177629e32msh468c56f39690263p1274e6jsnb35ddb5181ac',
+    'x-rapidapi-host': 'truth-dare.p.rapidapi.com'
+  }
+};
+
+try {
+	const response = await axios.request(options);
+	console.log(response.data);
+} catch (error) {
+	console.error(error);
+}
+
+// App=default-application_10242293
+// X-RapidAPI-Key=a177629e32msh468c56f39690263p1274e6jsnb35ddb5181ac
+// Request URL=rapidapi.com
+
+
